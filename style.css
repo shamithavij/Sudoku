@@ -1,0 +1,148 @@
+body {
+  background: #0f1720;
+  color: #e6eef6;
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: #e8ebea;
+  text-align: center;
+  font-size: 60px;
+  margin: 20px 0;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 10px 20px;
+}
+
+/* Side Panels */
+.left-panel, .right-panel {
+  background: #121826;
+  padding: 20px;
+  border-radius: 12px;
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.left-panel h2, .right-panel h2 {
+  color: #27ae60;
+  margin-bottom: 10px;
+}
+
+button, select {
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover, select:hover {
+  background-color: #1e8e50;
+}
+
+.right-panel p {
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+/* Leaderboard */
+#bestTimesList {
+  background: #0b2230;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 16px;
+  list-style: decimal;
+  margin-top: 5px;
+}
+
+/* Sudoku Board */
+.center-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(9, 50px);
+  grid-template-rows: repeat(9, 50px);
+  background: #27ae60;
+  padding: 4px;
+  border-radius: 8px;
+  position: relative;
+}
+
+.cell {
+  background: #121826;
+  color: #fff;
+  font-size: 20px;
+  text-align: center;
+  line-height: 50px;
+  cursor: pointer;
+  border: 1px solid #1e8e50;
+}
+
+.cell.prefilled {
+  background: #0b2230;
+  font-weight: bold;
+}
+
+.cell.selected {
+  background: rgba(39, 174, 96, 0.3);
+}
+
+/* Thicker lines for 3x3 grid */
+.board {
+  border: 3px solid #27ae60;
+}
+
+.cell:nth-child(3n) {
+  border-right: 3px solid #27ae60;
+}
+
+.cell:nth-child(9n+1) {
+  border-left: 3px solid #27ae60;
+}
+
+.cell:nth-child(n+19):nth-child(-n+27),
+.cell:nth-child(n+46):nth-child(-n+54) {
+  border-bottom: 3px solid #27ae60;
+}
+
+/* Keypad */
+.keypad {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.keys {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.key {
+  width: 50px;
+  height: 50px;
+  font-size: 20px;
+  border-radius: 8px;
+  background-color: #0b2230;
+  color: white;
+  border: 2px solid #27ae60;
+}
+
+.key:hover {
+  background-color: #1e8e50;
+}

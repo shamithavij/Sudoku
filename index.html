@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sudoku</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>GridIQ – The Sudoku Challenge</h1>
+    </header>
+
+    <div class="container">
+      <!-- Left Sidebar -->
+      <aside class="left-panel">
+        <h2>Controls</h2>
+        <label>Difficulty:</label>
+        <select id="difficulty">
+          <option value="easy">Easy</option>
+          <option value="medium" selected>Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+        <button id="newGameBtn">New Game</button>
+        <button id="hintBtn">Hint</button>
+        <button id="checkBtn">Check</button>
+        <button id="solveBtn">Solve</button>
+      </aside>
+
+      <!-- Sudoku Board -->
+      <main class="center-panel">
+        <div id="board" class="board"></div>
+
+        <div class="keypad">
+          <div class="keys">
+            <button class="key" data-key="1">1</button>
+            <button class="key" data-key="2">2</button>
+            <button class="key" data-key="3">3</button>
+            <button class="key" data-key="4">4</button>
+            <button class="key" data-key="5">5</button>
+            <button class="key" data-key="6">6</button>
+            <button class="key" data-key="7">7</button>
+            <button class="key" data-key="8">8</button>
+            <button class="key" data-key="9">9</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- Right Sidebar -->
+      <aside class="right-panel">
+        <h2>Status</h2>
+        <button id="eraseBtn">Erase</button>
+        <p>⏱️ Time: <span id="timer">00:00</span></p>
+        <p>❌ Mistakes: <span id="mistakes">0</span></p>
+        <p>Status: <span id="status">Playing</span></p>
+
+        <h2>🏆 Top 5 Times</h2>
+        <ol id="bestTimesList"></ol>
+      </aside>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
